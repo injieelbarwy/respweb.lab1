@@ -1,0 +1,17 @@
+body{
+margin:0;
+}
+
+.container{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+border:5px solid black;
+}
+
+.item{
+border:3px solid orange;
+padding:30px;
+font-size:20px;
+}
